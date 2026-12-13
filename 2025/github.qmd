@@ -355,7 +355,7 @@ Here are two helpful git sheat sheets:
     
 [unstop "What is GIT"](https://unstop.com/blog/what-is-git)
 
-    2. Set up 2-Factor Authentication on your GitHub account. This will be required to access the SATVILab GitHub organization. Contact Miguel Rodo (rdxmig002@myuct.ac.za) to be added to the SATVILab organization. 
+    2. Set up 2-Factor Authentication on your GitHub account. This will be required to access the SATVILab GitHub organization. Contact Miguel Rodo (miguel.rodo@outlook.com) to be added to the SATVILab organization. 
 
 [GitHub 2-Factor Authentication](https://github.com/settings/security)
 
