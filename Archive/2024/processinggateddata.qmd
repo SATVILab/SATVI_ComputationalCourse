@@ -837,8 +837,8 @@ Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role = c("aut", "
 Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
 Description: Detect differences in vaccine-induced responses by sex
 License: {{ License }}
-URL: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/#readme
-BugReports: https://github.com/SATVILab/Analysis24TBVaccSexDiffPeak/issues
+URL: https://github.com/SATVILab/Comp24TBVaccSexDiff/tree/analysis-peak#readme
+BugReports: https://github.com/SATVILab/Comp24TBVaccSexDiff/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.1
