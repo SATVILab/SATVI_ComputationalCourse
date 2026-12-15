@@ -43,7 +43,7 @@
       "Source": "GitHub",
       "RemoteType": "github",
       "RemoteHost": "api.github.com",
-      "RemoteRepo": "DataTidyILC",
+      "RemoteRepo": "CompILC",
       "RemoteUsername": "SATVILab",
       "RemoteSha": "9a560772cbe0ec2bf4a546f09671f2d7326ee720",
       "Requirements": [

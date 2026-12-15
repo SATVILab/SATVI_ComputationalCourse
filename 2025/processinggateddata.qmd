@@ -61,7 +61,7 @@ if (!requireNamespace("DataTidyILC", quietly = TRUE)) {
   if (!requireNamespace("remotes", quietly = TRUE)) {
     install.packages("remotes")
   }
-  remotes::install_github("SATVILab/DataTidyILC")
+  remotes::install_github("SATVILab/CompILC", ref = "9a560772cbe0ec2bf4a546f09671f2d7326ee720")
 }
 data("ilc_satvi_2023_1_3_tbl", package = "DataTidyILC")
 ilc_satvi_2023_1_3_tbl
